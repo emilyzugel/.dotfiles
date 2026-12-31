@@ -1,0 +1,10 @@
+[sshd]
+enabled = true
+port = 22
+filter = sshd
+backend = systemd
+banaction = ufw
+
+maxretry = 5
+findtime = 5m
+bantime = 24h
